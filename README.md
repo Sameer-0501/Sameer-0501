@@ -155,8 +155,6 @@ https://github.com/Sameer-0501/PersonalBlog-or-recipe-blog
 
 ![](https://github-readme-stats.vercel.app/api?username=Sameer-0501&show_icons=true&theme=tokyonight)
 
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Sameer-0501&layout=compact&theme=tokyonight)
-
 ![](https://streak-stats.demolab.com?user=Sameer-0501&theme=tokyonight)
 
 ---
