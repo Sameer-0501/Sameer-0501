@@ -151,6 +151,22 @@ https://github.com/Sameer-0501/PersonalBlog-or-recipe-blog
 
 ---
 
+## CosmicVerify
+
+CosmicVerify is a scalable, simple fullstack web application designed as a Cosmic Credential & Identity Verification Portal for star-explorers.
+Designed with glassmorphism styling and premium animations, the project serves as a showcase of robust full-stack architecture, clean coding practices, and defensive software design.
+
+*Highlights*
+
+* Frontend: EJS (Embedded JavaScript) Templates, Custom CSS, Hash-Based SPA Router, Vanilla Client-Side JavaScript
+* Backend: Node.js, Express.js
+* Database: SQLite3 (Persisted locally in database.db)
+* Background Worker: Custom Event-Loop Queue Processor
+* APIs & Middlewares: NASA Open APIs, JWT, BcryptJS, Cookie-Parser, Morgan (combined logging), Express-Rate-Limit, Node-Cache
+
+🔗 Repository:
+https://github.com/Sameer-0501/CosmicVerify
+
 ## 📊 GitHub Statistics
 
 ![](https://github-readme-stats.vercel.app/api?username=Sameer-0501&show_icons=true&theme=tokyonight)
