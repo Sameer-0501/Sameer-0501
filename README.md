@@ -6,7 +6,7 @@
 
 Building meaningful software products, engineering scalable applications, and turning real-world problems into technology-driven solutions.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Website-6366F1?style=for-the-badge&logo=vercel&logoColor=white)](https://mypremium-portfolio.vercel.app/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Website-6366F1?style=for-the-badge&logo=vercel&logoColor=white)](https://sameer-portfolio-phi-five.vercel.app/)
 [![GitHub](https://img.shields.io/badge/GitHub-Sameer--0501-181717?style=for-the-badge&logo=github)](https://github.com/Sameer-0501)
 
 </div>
