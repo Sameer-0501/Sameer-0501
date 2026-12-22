@@ -1,192 +1,251 @@
-# Hi 👋, I'm Sameer
+ <div align="center">
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=22&duration=3000&pause=1000&color=00C853&center=true&vCenter=true&width=700&lines=Software+Engineer;Full+Stack+Developer;Blockchain+Enthusiast;Java+%7C+React+%7C+Node.js;Always+Learning+Something+New" />
-</p>
+# Hey, I'm Sameer 👋
 
-### Software Engineer | Full Stack Developer | Blockchain Enthusiast
+### Full-Stack Developer | Software Engineer | Product Builder
 
-💻 Passionate about building scalable web applications, blockchain solutions, and modern full-stack systems.
+Building meaningful software products, engineering scalable applications, and turning real-world problems into technology-driven solutions.
 
-🎓 Information Science Graduate
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Website-6366F1?style=for-the-badge&logo=vercel&logoColor=white)](https://mypremium-portfolio.vercel.app/)
+[![GitHub](https://img.shields.io/badge/GitHub-Sameer--0501-181717?style=for-the-badge&logo=github)](https://github.com/Sameer-0501)
 
-🌱 Currently exploring Java, .NET, System Design, and Data Structures & Algorithms.
-
----
-
-## 🚀 About Me
-
-* 🔭 Currently working as a **Full Stack Java Intern at KodNest**
-* 🌾 Built a Blockchain-powered Agriculture Supply Chain platform
-* ⚡ Experienced in React.js, Node.js, PostgreSQL, TypeScript, and Blockchain development
-* 📚 Continuously learning Software Engineering best practices
-* 🎯 Goal: Become a Software Engineer building impactful products
+</div>
 
 ---
 
-## 💼 Experience
+## 👨‍💻 About Me
 
-### Full Stack Java Intern | KodNest
+I'm an Information Science graduate passionate about software engineering, full-stack development, and building practical technology products.
 
-*Jan 2026 – Present*
-
-* Completed hands-on Java training covering programming fundamentals and OOP concepts
-* Strengthened logical thinking through coding exercises and problem solving
-* Gained exposure to Software Development Life Cycle (SDLC)
-* Learned AI fundamentals and language model concepts
-
-### Full Stack Development Intern | Cognifyz Technologies
-
-*Nov 2025 – Dec 2025*
-
-* Worked on frontend and backend development tasks
-* Contributed to project modules with focus on usability and clean architecture
-* Collaborated within a development team environment
-* Delivered assigned tasks within deadlines
+- 🚀 Building **Know Then Move**, a career-tech platform focused on helping job seekers navigate their career journey with better information and preparation.
+- 💻 Experienced in developing full-stack applications, REST APIs, interactive interfaces, and database-driven systems.
+- 🧩 Interested in software architecture, product engineering, distributed systems, and intelligent applications.
+- 🌱 Continuously strengthening my knowledge of Java, .NET, system design, and data structures & algorithms.
+- 🎯 Focused on building reliable, maintainable, and user-centric software.
 
 ---
 
-## 🛠️ Tech Stack
+## 🚀 Featured Projects
 
-### Languages
+### 01. Know Then Move — Career Intelligence Platform
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+**Real jobs. A clearer path.**
 
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
+A career-tech platform designed to help job seekers discover employer opportunities, understand their experience-to-role fit, build evidence-backed resumes, prepare for interviews, and manage their job-search journey.
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+**Core capabilities:**
+- Employer and job-opening discovery through structured hiring-source intelligence.
+- Experience-to-role fit analysis to help candidates understand their suitability.
+- Evidence-backed resume intelligence with candidate-controlled suggestions and editing.
+- Interview preparation and personalized study guidance.
+- Application tracking and career journey management.
+- Integrated intelligence architecture connecting multiple career-focused engines.
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+**Engineering highlights:**
+- TypeScript-based frontend and backend architecture.
+- PostgreSQL and Redis integration.
+- Structured employer-source intelligence and ATS coverage.
+- Automated testing using Vitest and Playwright.
+- Performance-conscious frontend architecture and user experience engineering.
 
-\
+🌐 **Website:** https://knowthenmove.pages.dev/
 
-### Frontend
-
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react)
-
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite)
-
-![TailwindCSS](https://img.shields.io/badge/TailwindCSS-06B6D4?style=for-the-badge&logo=tailwindcss)
-
-\
-
-### Backend
-![NodeJS](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js)
-
-### Database
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql)
-
-### Blockchain
-
-![Blockchain](https://img.shields.io/badge/Blockchain-121D33?style=for-the-badge)
-
-![Smart Contracts](https://img.shields.io/badge/Smart%20Contracts-FF6B35?style=for-the-badge)
-\
+🔨 **Status:** In development — pre-launch.
 
 ---
 
-# 🌟 Featured Projects
+### 02. Agritech Blockchain Supply Chain
 
-## 🌾 Agritech Blockchain Supply Chain
+A decentralized agriculture and food supply-chain management application leveraging blockchain technology to improve transparency, traceability, and data integrity.
 
-A decentralized food supply chain management platform leveraging blockchain, smart contracts, P2P networking, and SHA-256 cryptography.
+**Highlights:**
+- Blockchain-based supply-chain architecture.
+- Smart contracts for transparent transactions.
+- Peer-to-peer networking.
+- SHA-256 cryptographic hashing.
+- Decentralized product traceability.
 
-**Highlights**
+**Technologies:** Blockchain, Smart Contracts, P2P Networking, SHA-256.
 
-* Smart Contract Development
-* Decentralized Architecture
-* Product Traceability
-* Data Integrity using SHA-256
-
-🔗 Repository:
-https://github.com/Sameer-0501/AGRITECH-Blockchain-Based-Argi-Food-Supply-Chain-Management
-
----
-
-## 📋 SyncUp – Real-Time Collaborative Project
-
-A Trello-inspired task management platform enabling real-time collaboration.
-
-**Highlights**
-
-* React.js Frontend
-* Node.js REST API
-* PostgreSQL Database
-* Real-Time Collaboration
-
-🔗 Repository:
-https://github.com/Sameer-0501/Syncup---Real---Time-Collaborative-Project
+🔗 [View Repository](https://github.com/Sameer-0501/AGRITECH-Blockchain-Based-Argi-Food-Supply-Chain-Management)
 
 ---
 
-## 🎯 Placement Readiness Platform
+### 03. SyncUp — Real-Time Collaborative Workspace
 
-A modern analytics platform helping students track placement preparation progress.
+A Trello-inspired task management application designed to support team collaboration and organized project workflows.
 
-**Highlights**
+**Highlights:**
+- Dynamic and responsive React interface.
+- Node.js and Express REST API.
+- PostgreSQL relational database.
+- Collaborative project and task management.
 
-* React 18
-* TypeScript
-* Tailwind CSS
-* Student Analytics Dashboard
+**Technologies:** React.js, Node.js, Express.js, PostgreSQL.
 
-🔗 Repository:
-https://github.com/Sameer-0501/placement-readiness-platform
-
----
-
-## 🍳 Personal Blog / Recipe Blog
-
-A Blazor WebAssembly application featuring recipe management and blogging capabilities.
-
-**Highlights**
-
-* Blazor WebAssembly
-* ASP.NET Core API
-* CRUD Operations
-* Shared C# Models
-
-🔗 Repository:
-https://github.com/Sameer-0501/PersonalBlog-or-recipe-blog
+🔗 [View Repository](https://github.com/Sameer-0501/Syncup---Real---Time-Collaborative-Project)
 
 ---
 
-## CosmicVerify
+### 04. Placement Readiness Platform
 
-CosmicVerify is a scalable, simple fullstack web application designed as a Cosmic Credential & Identity Verification Portal for star-explorers.
-Designed with glassmorphism styling and premium animations, the project serves as a showcase of robust full-stack architecture, clean coding practices, and defensive software design.
+A responsive, type-safe student analytics application designed to help students monitor and understand their placement preparation progress.
 
-*Highlights*
+**Highlights:**
+- Student analytics dashboard.
+- Type-safe application development.
+- Responsive interface for desktop and mobile.
+- React 18 application architecture.
 
-* Frontend: EJS (Embedded JavaScript) Templates, Custom CSS, Hash-Based SPA Router, Vanilla Client-Side JavaScript
-* Backend: Node.js, Express.js
-* Database: SQLite3 (Persisted locally in database.db)
-* Background Worker: Custom Event-Loop Queue Processor
-* APIs & Middlewares: NASA Open APIs, JWT, BcryptJS, Cookie-Parser, Morgan (combined logging), Express-Rate-Limit, Node-Cache
+**Technologies:** React 18, TypeScript, Tailwind CSS.
 
-🔗 Repository:
-https://github.com/Sameer-0501/CosmicVerify
+🔗 [View Repository](https://github.com/Sameer-0501/placement-readiness-platform)
+
+---
+
+### 05. Personal Blog / Recipe Blog
+
+A full-stack blogging and recipe management application built with Blazor WebAssembly and ASP.NET Core.
+
+**Highlights:**
+- Interactive Blazor WebAssembly frontend.
+- ASP.NET Core REST API.
+- Create, read, update, and delete operations.
+- Shared C# models between client and server.
+
+**Technologies:** C#, ASP.NET Core, Blazor WebAssembly.
+
+🔗 [View Repository](https://github.com/Sameer-0501/PersonalBlog-or-recipe-blog)
+
+---
+
+### 06. CosmicVerify — Credential & Identity Verification
+
+A credential and identity verification portal designed for self-explorers, featuring a modern interface and a structured full-stack architecture.
+
+**Highlights:**
+- Custom frontend templates and responsive interface.
+- Backend API development using Node.js and Express.
+- SQLite database integration.
+- Custom authentication and request-processing components.
+- Structured logging and backend middleware.
+
+**Technologies:** JavaScript, Node.js, Express.js, SQLite.
+
+---
+
+## 💼 Professional Experience
+
+### Full Stack Java Intern — KodNest
+
+*January 2026 – Present*
+
+- Developed foundational programming skills through hands-on Java training.
+- Practiced object-oriented programming and problem-solving techniques.
+- Explored AI fundamentals and differences between language models.
+- Strengthened understanding of software development workflows and practical coding.
+
+### Full Stack Development Intern — Cognifyz Technologies
+
+*November 2025 – December 2025*
+
+- Worked on frontend and backend development tasks.
+- Contributed to application features with an emphasis on usability and maintainable code structure.
+- Collaborated within a development team.
+- Completed assigned development tasks within deadlines.
+
+---
+
+## 🛠️ Technical Skills
+
+**Programming Languages**
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
+
+**Frontend Development**
+
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Blazor](https://img.shields.io/badge/Blazor-512BD4?style=flat-square&logo=blazor&logoColor=white)
+
+**Backend Development**
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
+![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+
+**Databases & Infrastructure**
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+
+**Testing & Development Tools**
+
+![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+
+**Other Areas**
+
+- Blockchain Development
+- Smart Contracts
+- Machine Learning
+- Software Architecture
+- RESTful API Design
+- Full-Stack Application Development
+
+---
 
 ## 📊 GitHub Statistics
 
-![](https://github-readme-stats.vercel.app/api?username=Sameer-0501&show_icons=true&theme=tokyonight)
+<div align="center">
 
-![](https://streak-stats.demolab.com?user=Sameer-0501&theme=tokyonight)
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=Sameer-0501&show_icons=true&theme=tokyonight&hide_border=true" />
 
----
+<br/>
 
-## 🎯 2026 Goals
+<img src="https://streak-stats.demolab.com?user=Sameer-0501&theme=tokyonight&hide_border=true" />
 
-* Master Java and DSA
-* Learn .NET Development
-* Build Production Ready Applications
-* Contribute to Open Source
-* Secure a Software Engineer Role
+</div>
 
 ---
 
-### 💡 Favorite Quote
+## 🎯 What I'm Focused On
 
-> First, solve the problem. Then, write the code.
+- Building and improving real-world software products.
+- Advancing full-stack engineering and backend development skills.
+- Strengthening Java, DSA, and problem-solving abilities.
+- Exploring scalable architectures and intelligent applications.
+- Writing clean, maintainable, and testable code.
+- Contributing to meaningful software engineering projects.
 
-⭐ Thanks for visiting my profile!
+---
+
+## 🤝 Let's Connect
+
+<div align="center">
+
+🌐 **Portfolio:** [mypremium-portfolio.vercel.app](https://mypremium-portfolio.vercel.app/)
+
+💻 **GitHub:** [Sameer-0501](https://github.com/Sameer-0501)
+
+🚀 **Know Then Move:** [Real jobs. A clearer path.](https://knowthenmove.pages.dev/)
+
+</div>
+
+---
+
+<div align="center">
+
+### Building products. Solving problems. Moving forward. 🚀
+
+⭐ Thanks for visiting my GitHub profile!
+
+</div>
