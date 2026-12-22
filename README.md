@@ -138,7 +138,7 @@ A credential and identity verification portal designed for self-explorers, featu
 
 ### Full Stack Java Intern — KodNest
 
-*January 2026 – Present*
+*January 2026 – Oct 2026*
 
 - Developed foundational programming skills through hands-on Java training.
 - Practiced object-oriented programming and problem-solving techniques.
